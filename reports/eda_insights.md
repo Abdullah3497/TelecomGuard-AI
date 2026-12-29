@@ -1,0 +1,12 @@
+# EDA insights (auto-generated from the data)
+
+- **01_churn_distribution** (`01_churn_distribution.png`): 1,869 of 7,043 customers (26.5%) churned, so the classes are imbalanced (about 2.8 retained per churner). Accuracy alone would be misleading: always predicting 'stay' would already score 73.5%.
+- **02_churn_by_contract** (`02_churn_by_contract.png`): Month-to-month customers churn at 42.7%, versus 11.3% on one-year and 2.8% on two-year contracts: longer commitments are strongly associated with retention.
+- **03_churn_by_tenure** (`03_churn_by_tenure.png`): Churn is highest early on (52.9% for 0-6 months) and falls steadily to 9.5% after 4 years. Median tenure is 10 months for churners vs 38 for retained customers.
+- **04_churn_by_internet** (`04_churn_by_internet.png`): Fiber-optic customers churn at 41.9%, compared with 19.0% for DSL and 7.4% for customers without internet. Fiber is also the most expensive service, so price and quality expectations may both play a part (this is an association, not proof of cause).
+- **05_monthly_charges_vs_churn** (`05_monthly_charges_vs_churn.png`): Churners pay more: median $79.65 per month vs $64.43 for retained customers. The churn density peaks in the high-charge region, where fiber and many add-ons sit.
+- **06_churn_by_payment** (`06_churn_by_payment.png`): Electronic-check customers churn at 45.3%, far above the 15.2-19.1% seen for the other three methods (mailed check, bank transfer, credit card).
+- **07_correlation_heatmap** (`07_correlation_heatmap.png`): Tenure has the strongest negative correlation with churn (r = -0.35); monthly charges correlate positively (r = 0.19). TotalCharges is strongly tied to tenure (r = 0.83) because it is roughly tenure x monthly charge, so the features overlap.
+- **08_tenure_vs_monthly_charges** (`08_tenure_vs_monthly_charges.png`): Churners cluster in the top-left (new customers with high charges): customers with tenure <= 12 months and charges >= $70 churn at 68.1% (n=880), whereas tenure > 24 months with charges < $70 churn at only 5.1% (n=1,602).
+- **09_churn_by_addons** (`09_churn_by_addons.png`): Customers with OnlineSecurity or TechSupport churn at about 14.6% / 15.2%, versus 41.8% / 41.6% without them. Streaming add-ons show a much smaller gap.
+- **10_contract_tenure_heatmap** (`10_contract_tenure_heatmap.png`): The highest churn rate (55.2%) is for month-to-month customers in their first 6 months; contract type matters at every tenure level, so the two effects are not just one signal.

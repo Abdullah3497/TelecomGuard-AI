@@ -1,0 +1,23 @@
+{
+  "final_model": "Random Forest",
+  "model_file": "random_forest.joblib",
+  "decision_threshold": 0.29,
+  "t_low": 0.133,
+  "t_high": 0.531,
+  "all_thresholds": {
+    "Logistic Regression": 0.34,
+    "Decision Tree": 0.35,
+    "Random Forest": 0.29,
+    "SVM": 0.44,
+    "XGBoost": 0.32
+  },
+  "random_state": 42,
+  "selection_rule": "highest mean of Recall, Precision, F1 and ROC-AUC on 5-fold out-of-fold training predictions (threshold tuned for F1); test set not used for selection",
+  "slugs": {
+    "Logistic Regression": "logistic_regression",
+    "Decision Tree": "decision_tree",
+    "Random Forest": "random_forest",
+    "SVM": "svm",
+    "XGBoost": "xgboost"
+  }
+}

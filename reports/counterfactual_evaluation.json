@@ -1,0 +1,55 @@
+{
+  "customers_evaluated": 553,
+  "max_changes_allowed": 3,
+  "validity_probability_reduced": 1.0,
+  "validity_crosses_threshold": 0.9909584086799277,
+  "validity_crosses_threshold_plausible_only": 0.9909584086799277,
+  "mean_best_reduction_pp": 41.972754076996814,
+  "median_best_reduction_pp": 41.591294771385854,
+  "actionability_scenarios_only_actionable": 1.0,
+  "immutable_attribute_violations": 0,
+  "sparsity_mean_changes_to_flip": 1.5127737226277371,
+  "sparsity_mean_changes_to_flip_plausible": 1.5127737226277371,
+  "sparsity_distribution": {
+    "1": 341,
+    "2": 133,
+    "3": 74
+  },
+  "plausibility_all_scenarios": 0.9228546792957891,
+  "plausibility_of_minimal_counterfactuals": 1.0,
+  "ablations": {
+    "without_discounts": {
+      "validity_probability_reduced": 1.0,
+      "validity_crosses_threshold": 0.9909584086799277,
+      "median_best_reduction_pp": 41.591294771385854,
+      "sparsity_mean_changes_to_flip": 1.5127737226277371,
+      "plausibility_all_scenarios": 0.9993184674035738,
+      "plausibility_of_minimal_counterfactuals": 1.0
+    },
+    "without_contract_change": {
+      "validity_probability_reduced": 1.0,
+      "validity_crosses_threshold": 0.8209764918625678,
+      "median_best_reduction_pp": 33.62836944766971,
+      "sparsity_mean_changes_to_flip": 1.5903083700440528,
+      "plausibility_all_scenarios": 0.9262275067678751,
+      "plausibility_of_minimal_counterfactuals": 0.9889867841409692
+    },
+    "without_discounts_and_contract_change": {
+      "validity_probability_reduced": 1.0,
+      "validity_crosses_threshold": 0.8155515370705244,
+      "median_best_reduction_pp": 33.62836944766971,
+      "sparsity_mean_changes_to_flip": 1.5853658536585367,
+      "plausibility_all_scenarios": 0.9995055812272995,
+      "plausibility_of_minimal_counterfactuals": 1.0
+    }
+  },
+  "decision_threshold": 0.29,
+  "model": "Random Forest",
+  "seconds": 143.4,
+  "limitations": [
+    "Scenarios are model-based hypotheticals; the dataset is observational so the model's response to a change is an association, not a proven causal effect.",
+    "Add-on prices are estimated with a linear fit of monthly charges, not real price lists.",
+    "Retention offers (discounts, incentives) cost money; this evaluation ignores cost and customer acceptance.",
+    "Contract / payment changes keep tenure and billing history fixed; real customers may behave differently after switching."
+  ]
+}

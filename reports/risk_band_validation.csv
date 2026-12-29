@@ -1,0 +1,4 @@
+band,customers,observed_churn_rate
+Low Risk,608,0.05098684210526316
+Medium Risk,541,0.3031423290203327
+High Risk,260,0.6884615384615385

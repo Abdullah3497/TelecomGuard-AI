@@ -1,0 +1,120 @@
+{
+  "n_train": 5634,
+  "overall_churn_rate": 0.2653532126375577,
+  "monthly_charges": {
+    "median": 70.5,
+    "p75": 90.0,
+    "p90": 103.05
+  },
+  "monthly_by_internet": {
+    "DSL": {
+      "min": 23.45,
+      "max": 94.8,
+      "median": 56.15
+    },
+    "Fiber optic": {
+      "min": 68.25,
+      "max": 118.75,
+      "median": 92.45
+    },
+    "No": {
+      "min": 18.4,
+      "max": 26.9,
+      "median": 20.15
+    }
+  },
+  "churn_by_payment": {
+    "Bank transfer (automatic)": 0.16157556270096463,
+    "Credit card (automatic)": 0.14921681780708987,
+    "Electronic check": 0.4574299312533051,
+    "Mailed check": 0.19284603421461896
+  },
+  "churn_by_contract": {
+    "Month-to-month": 0.4274661508704062,
+    "One year": 0.11082693947144075,
+    "Two year": 0.02869757174392936
+  },
+  "churn_by_internet": {
+    "DSL": 0.1868869385647909,
+    "Fiber optic": 0.4208618606524366,
+    "No": 0.07248764415156507
+  },
+  "short_tenure_months": 12,
+  "short_tenure_churn_rate": 0.47322970639032813,
+  "churn_by_addon": {
+    "OnlineSecurity": {
+      "Yes": 0.14417744916820702,
+      "No": 0.4193779048981051
+    },
+    "OnlineBackup": {
+      "Yes": 0.21587462082912032,
+      "No": 0.4013104013104013
+    },
+    "DeviceProtection": {
+      "Yes": 0.22792607802874743,
+      "No": 0.3895631067961165
+    },
+    "TechSupport": {
+      "Yes": 0.15160703456640387,
+      "No": 0.41753879465896787
+    },
+    "StreamingTV": {
+      "Yes": 0.3053783044667274,
+      "No": 0.3310871518418688
+    },
+    "StreamingMovies": {
+      "Yes": 0.30049931911030414,
+      "No": 0.33603969327920613
+    }
+  },
+  "service_prices": {
+    "base_dsl": 38.532450950703776,
+    "Fiber optic": 29.979636936576718,
+    "MultipleLines": 8.455645119245384,
+    "OnlineSecurity": 5.535777440032177,
+    "OnlineBackup": 4.692066087373441,
+    "DeviceProtection": 4.551839966388568,
+    "TechSupport": 5.629863589078248,
+    "StreamingTV": 9.523137822967255,
+    "StreamingMovies": 9.200837147135937
+  },
+  "price_model_r2": 0.928492925212619,
+  "combo_counts": {
+    "Month-to-month|DSL|Bank transfer (automatic)": 157,
+    "Month-to-month|DSL|Credit card (automatic)": 144,
+    "Month-to-month|DSL|Electronic check": 382,
+    "Month-to-month|DSL|Mailed check": 290,
+    "Month-to-month|Fiber optic|Bank transfer (automatic)": 265,
+    "Month-to-month|Fiber optic|Credit card (automatic)": 231,
+    "Month-to-month|Fiber optic|Electronic check": 1052,
+    "Month-to-month|Fiber optic|Mailed check": 159,
+    "Month-to-month|No|Bank transfer (automatic)": 54,
+    "Month-to-month|No|Credit card (automatic)": 50,
+    "Month-to-month|No|Electronic check": 50,
+    "Month-to-month|No|Mailed check": 268,
+    "One year|DSL|Bank transfer (automatic)": 111,
+    "One year|DSL|Credit card (automatic)": 136,
+    "One year|DSL|Electronic check": 98,
+    "One year|DSL|Mailed check": 107,
+    "One year|Fiber optic|Bank transfer (automatic)": 128,
+    "One year|Fiber optic|Credit card (automatic)": 125,
+    "One year|Fiber optic|Electronic check": 153,
+    "One year|Fiber optic|Mailed check": 30,
+    "One year|No|Bank transfer (automatic)": 71,
+    "One year|No|Credit card (automatic)": 58,
+    "One year|No|Electronic check": 27,
+    "One year|No|Mailed check": 129,
+    "Two year|DSL|Bank transfer (automatic)": 181,
+    "Two year|DSL|Credit card (automatic)": 187,
+    "Two year|DSL|Electronic check": 52,
+    "Two year|DSL|Mailed check": 92,
+    "Two year|Fiber optic|Bank transfer (automatic)": 137,
+    "Two year|Fiber optic|Credit card (automatic)": 127,
+    "Two year|Fiber optic|Electronic check": 63,
+    "Two year|Fiber optic|Mailed check": 13,
+    "Two year|No|Bank transfer (automatic)": 140,
+    "Two year|No|Credit card (automatic)": 155,
+    "Two year|No|Electronic check": 14,
+    "Two year|No|Mailed check": 198
+  }
+}

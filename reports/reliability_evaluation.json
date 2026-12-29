@@ -1,0 +1,301 @@
+{
+  "n_test": 1409,
+  "final_model": "Random Forest",
+  "conformal": {
+    "Logistic Regression": [
+      {
+        "confidence": 0.8,
+        "coverage": 0.7835344215755855,
+        "coverage_churners": 0.7834224598930482,
+        "coverage_stayers": 0.7835748792270532,
+        "share_confident": 0.9396735273243435,
+        "accuracy_when_confident": 0.7696374622356495,
+        "model_accuracy_when_not_confident": 0.6470588235294118
+      },
+      {
+        "confidence": 0.9,
+        "coverage": 0.9013484740951029,
+        "coverage_churners": 0.9010695187165776,
+        "coverage_stayers": 0.9014492753623189,
+        "share_confident": 0.6792051100070973,
+        "accuracy_when_confident": 0.8547544409613375,
+        "model_accuracy_when_not_confident": 0.5663716814159292
+      },
+      {
+        "confidence": 0.95,
+        "coverage": 0.9517388218594748,
+        "coverage_churners": 0.9572192513368984,
+        "coverage_stayers": 0.9497584541062802,
+        "share_confident": 0.4918381831085876,
+        "accuracy_when_confident": 0.9018759018759018,
+        "model_accuracy_when_not_confident": 0.6270949720670391
+      }
+    ],
+    "Decision Tree": [
+      {
+        "confidence": 0.8,
+        "coverage": 0.7792760823278921,
+        "coverage_churners": 0.786096256684492,
+        "coverage_stayers": 0.7768115942028986,
+        "share_confident": 0.9559971611071683,
+        "accuracy_when_confident": 0.7691165553080921,
+        "model_accuracy_when_not_confident": 0.6935483870967742
+      },
+      {
+        "confidence": 0.9,
+        "coverage": 0.8765081618168914,
+        "coverage_churners": 0.9197860962566845,
+        "coverage_stayers": 0.8608695652173913,
+        "share_confident": 0.6664300922640171,
+        "accuracy_when_confident": 0.8146964856230032,
+        "model_accuracy_when_not_confident": 0.6680851063829787
+      },
+      {
+        "confidence": 0.95,
+        "coverage": 0.9588360539389638,
+        "coverage_churners": 0.9385026737967914,
+        "coverage_stayers": 0.966183574879227,
+        "share_confident": 0.47480482611781405,
+        "accuracy_when_confident": 0.9133034379671151,
+        "model_accuracy_when_not_confident": 0.6324324324324324
+      }
+    ],
+    "Random Forest": [
+      {
+        "confidence": 0.8,
+        "coverage": 0.7998580553584103,
+        "coverage_churners": 0.8101604278074866,
+        "coverage_stayers": 0.7961352657004831,
+        "share_confident": 0.9297374024130589,
+        "accuracy_when_confident": 0.7847328244274809,
+        "model_accuracy_when_not_confident": 0.42424242424242425
+      },
+      {
+        "confidence": 0.9,
+        "coverage": 0.8928317955997161,
+        "coverage_churners": 0.8743315508021391,
+        "coverage_stayers": 0.8995169082125604,
+        "share_confident": 0.6905606813342796,
+        "accuracy_when_confident": 0.8448098663926003,
+        "model_accuracy_when_not_confident": 0.5688073394495413
+      },
+      {
+        "confidence": 0.95,
+        "coverage": 0.950319375443577,
+        "coverage_churners": 0.9625668449197861,
+        "coverage_stayers": 0.9458937198067633,
+        "share_confident": 0.47835344215755854,
+        "accuracy_when_confident": 0.8961424332344213,
+        "model_accuracy_when_not_confident": 0.6340136054421769
+      }
+    ],
+    "SVM": [
+      {
+        "confidence": 0.8,
+        "coverage": 0.7821149751596878,
+        "coverage_churners": 0.8021390374331551,
+        "coverage_stayers": 0.77487922705314,
+        "share_confident": 0.9261887863733144,
+        "accuracy_when_confident": 0.7647509578544062,
+        "model_accuracy_when_not_confident": 0.7403846153846154
+      },
+      {
+        "confidence": 0.9,
+        "coverage": 0.8928317955997161,
+        "coverage_churners": 0.8877005347593583,
+        "coverage_stayers": 0.8946859903381642,
+        "share_confident": 0.6550745209368346,
+        "accuracy_when_confident": 0.8364030335861322,
+        "model_accuracy_when_not_confident": 0.6275720164609053
+      },
+      {
+        "confidence": 0.95,
+        "coverage": 0.9567068843151171,
+        "coverage_churners": 0.9598930481283422,
+        "coverage_stayers": 0.9555555555555556,
+        "share_confident": 0.45635202271114267,
+        "accuracy_when_confident": 0.9051321928460342,
+        "model_accuracy_when_not_confident": 0.6462140992167101
+      }
+    ],
+    "XGBoost": [
+      {
+        "confidence": 0.8,
+        "coverage": 0.7955997161107168,
+        "coverage_churners": 0.7967914438502673,
+        "coverage_stayers": 0.7951690821256039,
+        "share_confident": 0.9318665720369056,
+        "accuracy_when_confident": 0.7806549885757806,
+        "model_accuracy_when_not_confident": 0.5208333333333334
+      },
+      {
+        "confidence": 0.9,
+        "coverage": 0.8992193044712562,
+        "coverage_churners": 0.8957219251336899,
+        "coverage_stayers": 0.9004830917874396,
+        "share_confident": 0.681334279630944,
+        "accuracy_when_confident": 0.8520833333333333,
+        "model_accuracy_when_not_confident": 0.5723830734966593
+      },
+      {
+        "confidence": 0.95,
+        "coverage": 0.9552874378992193,
+        "coverage_churners": 0.9491978609625669,
+        "coverage_stayers": 0.957487922705314,
+        "share_confident": 0.47480482611781405,
+        "accuracy_when_confident": 0.905829596412556,
+        "model_accuracy_when_not_confident": 0.6337837837837837
+      }
+    ]
+  },
+  "verdict": {
+    "Logistic Regression": [
+      {
+        "reliability": "High",
+        "customers": 937,
+        "accuracy": 0.8527214514407684
+      },
+      {
+        "reliability": "Moderate",
+        "customers": 343,
+        "accuracy": 0.5947521865889213
+      },
+      {
+        "reliability": "Low",
+        "customers": 129,
+        "accuracy": 0.5503875968992248
+      },
+      {
+        "reliability": "All",
+        "customers": 1409,
+        "accuracy": 0.7622427253371186
+      }
+    ],
+    "Decision Tree": [
+      {
+        "reliability": "High",
+        "customers": 906,
+        "accuracy": 0.8156732891832229
+      },
+      {
+        "reliability": "Moderate",
+        "customers": 359,
+        "accuracy": 0.7270194986072424
+      },
+      {
+        "reliability": "Low",
+        "customers": 144,
+        "accuracy": 0.5486111111111112
+      },
+      {
+        "reliability": "All",
+        "customers": 1409,
+        "accuracy": 0.765791341376863
+      }
+    ],
+    "Random Forest": [
+      {
+        "reliability": "High",
+        "customers": 956,
+        "accuracy": 0.8441422594142259
+      },
+      {
+        "reliability": "Moderate",
+        "customers": 325,
+        "accuracy": 0.5969230769230769
+      },
+      {
+        "reliability": "Low",
+        "customers": 128,
+        "accuracy": 0.5390625
+      },
+      {
+        "reliability": "All",
+        "customers": 1409,
+        "accuracy": 0.759403832505323
+      }
+    ],
+    "SVM": [
+      {
+        "reliability": "High",
+        "customers": 890,
+        "accuracy": 0.8415730337078652
+      },
+      {
+        "reliability": "Moderate",
+        "customers": 410,
+        "accuracy": 0.6463414634146342
+      },
+      {
+        "reliability": "Low",
+        "customers": 109,
+        "accuracy": 0.5779816513761468
+      },
+      {
+        "reliability": "All",
+        "customers": 1409,
+        "accuracy": 0.7643718949609652
+      }
+    ],
+    "XGBoost": [
+      {
+        "reliability": "High",
+        "customers": 939,
+        "accuracy": 0.8519701810436635
+      },
+      {
+        "reliability": "Moderate",
+        "customers": 339,
+        "accuracy": 0.6047197640117994
+      },
+      {
+        "reliability": "Low",
+        "customers": 131,
+        "accuracy": 0.5343511450381679
+      },
+      {
+        "reliability": "All",
+        "customers": 1409,
+        "accuracy": 0.7629524485450674
+      }
+    ]
+  },
+  "agreement": [
+    {
+      "models_agreeing": 1,
+      "customers": 11,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "models_agreeing": 2,
+      "customers": 29,
+      "accuracy": 0.5862068965517241
+    },
+    {
+      "models_agreeing": 3,
+      "customers": 63,
+      "accuracy": 0.4603174603174603
+    },
+    {
+      "models_agreeing": 4,
+      "customers": 86,
+      "accuracy": 0.5348837209302325
+    },
+    {
+      "models_agreeing": 5,
+      "customers": 1220,
+      "accuracy": 0.8008196721311476
+    }
+  ],
+  "unusual_input": {
+    "false_alarm_rate_on_real_test_customers": 0.017743080198722498,
+    "extreme_values": {
+      "detected": 1.0,
+      "roc_auc_vs_real": 1.0
+    },
+    "shuffled_attributes": {
+      "detected": 0.8623136976579134,
+      "roc_auc_vs_real": 0.984335718721934
+    }
+  }
+}

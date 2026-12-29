@@ -1,0 +1,31 @@
+{
+  "Logistic Regression": {
+    "C": 10,
+    "class_weight": null,
+    "_imbalance_strategy": "no weighting"
+  },
+  "Decision Tree": {
+    "class_weight": "balanced",
+    "max_depth": 5,
+    "min_samples_leaf": 50,
+    "_imbalance_strategy": "class weighting"
+  },
+  "Random Forest": {
+    "class_weight": null,
+    "max_depth": 10,
+    "min_samples_leaf": 10,
+    "_imbalance_strategy": "no weighting"
+  },
+  "SVM": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": 0.01,
+    "_imbalance_strategy": "class weighting"
+  },
+  "XGBoost": {
+    "max_depth": 2,
+    "min_child_weight": 5,
+    "scale_pos_weight": 1.0,
+    "_imbalance_strategy": "no weighting"
+  }
+}
